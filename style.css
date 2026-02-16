@@ -1,0 +1,25 @@
+* {
+    margin: 0px;
+    box-sizing: border-box;
+    padding: 0px;
+}
+
+body {
+    background-image: url(OIP.webp);
+    height: 100vh;
+    
+}
+
+.iftar {
+    flex-direction: column;
+
+}
+
+label {
+    font-size: 30px;
+}
+
+label:active {
+    background-color: red;
+
+}
